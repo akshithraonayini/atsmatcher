@@ -18,7 +18,7 @@ TECH_SKILLS = {
     "aws", "azure", "gcp", "docker", "kubernetes", "terraform", "ansible", "jenkins", "github actions", "ci/cd",
     "react", "next.js", "node", "node.js", "express", "fastapi", "flask", "django", "spring", "spring boot",
     "git", "jira", "linux", "bash", "shell", "power bi", "tableau", "airflow",
-    "data structures", "algorithms", "oop", "rest api", "microservices"
+    "data structures", "algorithms", "oop", "rest api", "microservices","system design"
 }
 TECH_SKILLS = {s.lower().strip() for s in TECH_SKILLS}
 def extract_text_from_pdf(path: str) -> str:
