@@ -168,7 +168,6 @@ def extract_text(file_path):
         raise ValueError("Unsupported file type! Please upload PDF or DOCX.")
 
 # matcher.py
-
 # all your functions here: extract_text, compute_scores, pretty_print, etc.
 
 if __name__ == "__main__":
